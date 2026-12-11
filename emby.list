@@ -6,6 +6,10 @@ DOMAIN,vip.886223.xyz,DIRECT
 DOMAIN,emby.my,DIRECT
 DOMAIN-SUFFIX,louyumingdeshizhu.com,DIRECT
 
+# 猫窝 GD VIP 白名单直连规则（Loon）
+DOMAIN-SUFFIX,k8ai.de,DIRECT
+DOMAIN-SUFFIX,maoy.de,DIRECT
+
 DOMAIN,rp-emby.yx1314.de5.net,DIRECT
 DOMAIN-SUFFIX,suanran9527.com,DIRECT
 DOMAIN,ct.pdtvs.com,DIRECT
