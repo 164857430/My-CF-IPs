@@ -27,6 +27,7 @@ DOMAIN,stream-1.sadchicktv.com,DIRECT
 DOMAIN,cdn.origamiart.fun,DIRECT
 DOMAIN,cf.306699.xyz,DIRECT
 DOMAIN,juyingemby.7890888.xyz,DIRECT
+DOMAIN,emby.guanlan.org,DIRECT
 
 DOMAIN-SUFFIX,lilyemby.app,PROXY
 DOMAIN-SUFFIX,lilyemby.cc,DIRECT
@@ -36,7 +37,7 @@ DOMAIN-SUFFIX,longemby.top,DIRECT
 DOMAIN-SUFFIX,hii.pp.ua,DIRECT
 DOMAIN-SUFFIX,dolby.dpdns.org,DIRECT
 DOMAIN,cc.111466.xyz,DIRECT
-DOMAIN,emby.guanlan.org,DIRECT
+
 
 DOMAIN-SUFFIX,agagag.eu.org,DIRECT
 DOMAIN,emby.sl.al,DIRECT
